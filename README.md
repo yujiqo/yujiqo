@@ -1,9 +1,3 @@
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Monaco&size=30&duration=3000&pause=500&color=F7F7F7&center=true&random=true&width=435&lines=AI+Researcher;Low-level+Programmer;Linux+ricer;Knowledge+hunter;Motion+Designer;Music+Writer;Drawing+Artist;Language+learner)](https://git.io/typing-svg)
-
-</div>
-
 ## About me
 4th year computer science student from Kazakhstan. I have quite broad field of interests. tech, science, art, music, games – it's all about me. And I can't fit everything into my life, but at least I do things I care about and genuinely want to do. 
 
